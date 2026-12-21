@@ -14,8 +14,8 @@ async def GetUnionTerritoriesAndCentralAnnouncements():
     """
     results = []
     is_ci = os.getenv('GITHUB_ACTIONS') == 'true'
+
     
-    # List of scrapers to run
     scrapers = [
         ("Goa", GetGoaAnnoucements),
         ("Gujarat", GetGujaratAnnoucements),

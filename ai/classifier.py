@@ -36,9 +36,7 @@ async def classify_ai(
                 temperature=0,
                 timeout=10
             )
-
-            print(response)
-
+            
             result = response.choices[0].message.content.strip().lower()
 
             if "announcement" in result:

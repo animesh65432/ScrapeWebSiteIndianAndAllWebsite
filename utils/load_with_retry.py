@@ -25,9 +25,7 @@ async def load_with_retry(
 
     # Detect CI environment and adjust parameters
     is_ci = os.getenv('GITHUB_ACTIONS') == 'true'
-    
-    print(f"🔄 Loading URL for part: {part}")
-    
+
     if is_ci:
         timeout = max(timeout, 60)
         delay = max(delay, 5)
@@ -53,12 +51,9 @@ async def load_with_retry(
                 ),
             )
 
-            print(f"✅ Page loaded successfully and element found: {html_element}")
             return True
 
         except TimeoutException as e:
-            print(f"[Retry {attempt}/{retries}] ❌ Timeout waiting for element: {html_element}")
-            
             try:
                 title = driver.title
                 print(f"   📄 Page title: {title}")

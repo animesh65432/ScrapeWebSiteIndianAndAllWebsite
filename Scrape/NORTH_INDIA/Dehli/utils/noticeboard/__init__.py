@@ -25,18 +25,19 @@ async def scrape_website(url: str):
         driver = None
         
         soup = BeautifulSoup(html, "html.parser")
-        annpouncementshtmlLists = soup.find_all("div", {"class": "notification-view"})
+
+        content_div = soup.find("div",{ "class" :"card-listing"}).find("ul")
+
+        announcementshtmlLists = content_div.find_all("li")
 
         results = []
         
-        for li in annpouncementshtmlLists:
+        for li in announcementshtmlLists:
             title_el = li.select_one(".tab-title")
             date_el = li.select_one(".tab-date")
-            
-            # Fix: get_text() without arguments, or get_text(strip=True)
+
             if title_el:
                 title_text = title_el.get_text(strip=True)
-                # Remove the date and file size pattern from title
                 title = re.sub(r'Date\s*:\s*\d{2}-\d{2}-\d{4}\s*\|\s*[\d.]+\s*(KB|MB|GB)', '', title_text).strip()
             else:
                 title = None
@@ -44,7 +45,6 @@ async def scrape_website(url: str):
             date = ""
             date_obj = None
             
-            # Fix: get_text() without arguments
             if date_el:
                 date_text = date_el.get_text(strip=True)
                 if "Date :" in date_text:
@@ -53,17 +53,16 @@ async def scrape_website(url: str):
                         date_obj = datetime.strptime(date, "%d-%m-%Y").date()
                     except ValueError:
                         date_obj = None
-            
-            # Fix: Find link within the current li element, not the entire soup
+
             link_el = li.find("a", {"class": "tab-view"})
             link = urljoin(url, link_el.get("href")) if link_el and link_el.get("href") else ""
-            
-            # Only add if we have all required fields and date matches today
+
             if title and link and date_obj and datetime.now().date() == date_obj:
                 results.append({
                     "title": title,
                     "pdf_link": link,
-                    "state": "Delhi"  
+                    "state": "Delhi" ,
+                    date: date_obj.isoformat()
                 })
         
         return results
