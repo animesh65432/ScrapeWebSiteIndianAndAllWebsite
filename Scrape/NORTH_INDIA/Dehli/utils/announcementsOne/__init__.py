@@ -1,3 +1,5 @@
+from urllib.parse import urljoin
+
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
 from datetime import datetime, timedelta 
@@ -5,6 +7,7 @@ import re
 from utils.load_with_retry import load_with_retry
 from config.safe_quit import safe_quit
 import asyncio
+
 
 async def scrape_website(url: str):
     driver = None
@@ -25,24 +28,27 @@ async def scrape_website(url: str):
         
         soup = BeautifulSoup(html, "html.parser")
         results = []
-        notificationAll = soup.find_all("div",{"class" :"notification-view"})
+
+        notificationAll = soup.find("div",{"class" :"card-listing"}).find("ul").find_all("li")
 
         for notification in notificationAll:
             title = notification.find("div", class_="tab-title").get_text(strip=True)
             date_text = notification.find("div", class_="tab-date").get_text(strip=True)
+            link_el = notification.find("a", {"class": "tab-view"})
             date_match = re.search(r"Date:\s*(\d{2}-\d{2}-\d{4})", date_text)
             date = datetime.strptime(date_match.group(1), "%d-%m-%Y").date()
-            
             check_date = datetime.now().date()
+            link = link_el.get("href")
+            full_url = urljoin("https://dsssb.delhi.gov.in", link)
 
             if date == check_date:
                 results.append({
                     "title": title,
                     "date": date.isoformat(),
-                    "url": url,
+                    "share_url": full_url,
                     "state": "Delhi"
                 })
-                
+                  
         return results
         
     except Exception as e:

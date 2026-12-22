@@ -51,7 +51,7 @@ async def scrape_website(url: str):
                 results.append({
                     "title": title_el.get_text(strip=True),
                     "date": date.isoformat(),
-                    "url": link,
+                    "share_url": link,
                     "state": "Delhi"
                 })
         

@@ -52,7 +52,7 @@ async def scrape_website(url: str):
             if notice_date == datetime.now().date():
                 results.append({
                     "title": title_el.get_text(strip=True),
-                    "url": link,
+                    "pdf_url": link,
                     "state": "Delhi",
                     "date": notice_date.isoformat()
                 })

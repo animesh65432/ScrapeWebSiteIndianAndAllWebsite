@@ -1,3 +1,5 @@
+from urllib.parse import urljoin
+
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
 from datetime import datetime
@@ -24,22 +26,25 @@ async def scrape_website(url: str):
         driver = None
         
         soup = BeautifulSoup(html, "html.parser")
+
         results = []
-        notificationAll = soup.find_all("div",{"class" :"notification-view"})
+        notificationAll = soup.find("div",{"class" :"card-listing"}).find("ul").find_all("li")
+
 
         for notification in notificationAll:
             title = notification.find("div", class_="tab-title").get_text(strip=True)
             date_text = notification.find("div", class_="tab-date").get_text(strip=True)
             date_match = re.search(r"Date:\s*(\d{2}-\d{2}-\d{4})", date_text)
+            link_el = notification.find("a",class_="tab-view")
             date = datetime.strptime(date_match.group(1), "%d-%m-%Y").date()
-            
+            link = urljoin(url, link_el["href"]) if link_el and link_el.get("href") else ""
             check_date = datetime.now().date()
 
             if date == check_date:
                 results.append({
                     "title": title,
                     "date": date.isoformat(),
-                    "url": url,
+                    "share_url": link,
                     "state": "Delhi"
                 })
                 
