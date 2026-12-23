@@ -40,6 +40,7 @@ async def load_with_retry(
             # FIX: Actually navigate to the URL
             await loop.run_in_executor(None, lambda: driver.get(url))
             
+            
             # Small delay to let page start loading
             await asyncio.sleep(2)
 

@@ -23,8 +23,8 @@ async def GetNorthIndiaAnnouncements():
     # List of scrapers to run
     scrapers = [
         # ("Chandigarh", GetChandigrahAnnoucements),
-        ("Delhi", GetDehliAnnoucements),
-        # ("Haryana", GetHaryanaAnnoucements),
+        # ("Delhi", GetDehliAnnoucements),
+        ("Haryana", GetHaryanaAnnoucements),
         # ("HimachalPradesh", GetHimachalPradeshAnnoucements),
         # ("JammuandKashmir", GetJammuandKashmirAnnoucements),
         # ("Punjab", GetPunjabAnnoucements),

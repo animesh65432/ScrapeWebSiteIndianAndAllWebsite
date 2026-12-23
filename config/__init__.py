@@ -47,8 +47,9 @@ NORTH_INDIA = {
         "https://psc.uk.gov.in/"
     ],
     "Chandigarh": [
-        "https://chandigarh.gov.in/news-press-releases",
-        "https://chandigarh.gov.in/recruitment"
+        "https://chandigarh.gov.in/whatsnew",
+        "https://chandigarh.gov.in/recruitment",
+        "https://chdpr.gov.in/pages/press"
     ]
 }
 
