@@ -1,4 +1,5 @@
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
@@ -38,7 +39,7 @@ async def scrape_website(url: str):
             link_el = notification.find("a",class_="tab-view")
             date = datetime.strptime(date_match.group(1), "%d-%m-%Y").date()
             link = urljoin(url, link_el["href"]) if link_el and link_el.get("href") else ""
-            check_date = datetime.now().date()
+            check_date = datetime.now(ZoneInfo("Asia/Kolkata")).date()
 
             if date == check_date:
                 results.append({

@@ -1,4 +1,5 @@
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
 from datetime import datetime
@@ -26,7 +27,7 @@ async def scrape_website(url: str):
 
         rows = soup.find("table").find("tbody").find_all("tr")
 
-        today = datetime.now().date()
+        today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
         results = []
 
         for row in rows:

@@ -13,23 +13,16 @@ import os
 
 
 async def GetNorthIndiaAnnouncements():
-    """
-    Scrape all North India announcements with better error handling.
-    Continues even if individual scrapers fail.
-    """
     results = []
-    is_ci = os.getenv('GITHUB_ACTIONS') == 'true'
-    
-    # List of scrapers to run
     scrapers = [
-        # ("Chandigarh", GetChandigrahAnnoucements),
-        # ("Delhi", GetDehliAnnoucements),
+        ("Chandigarh", GetChandigrahAnnoucements),
+        ("Delhi", GetDehliAnnoucements),
         ("Haryana", GetHaryanaAnnoucements),
-        # ("HimachalPradesh", GetHimachalPradeshAnnoucements),
-        # ("JammuandKashmir", GetJammuandKashmirAnnoucements),
-        # ("Punjab", GetPunjabAnnoucements),
-        # ("Uttarakhand", GetUttarakhandAnnouncements),
-        # ("UttarPradesh", GetUttarPradeshAnnoucements),
+        ("HimachalPradesh", GetHimachalPradeshAnnoucements),
+        ("JammuandKashmir", GetJammuandKashmirAnnoucements),
+        ("Punjab", GetPunjabAnnoucements),
+        ("Uttarakhand", GetUttarakhandAnnouncements),
+        ("UttarPradesh", GetUttarPradeshAnnoucements),
     ]
     
     failed_scrapers = []

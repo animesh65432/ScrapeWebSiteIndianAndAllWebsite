@@ -1,11 +1,10 @@
-from .utils import scraping_website
+from .utils.press import scrape_website as press_scraping_website
 from config import NORTH_INDIA
-
 
 async def GetHimachalPradeshAnnoucements():
     try:
-        print("Scraping HimachalPradesh Announcements...")
-        return await scraping_website(NORTH_INDIA["HimachalPradesh"])
+        press_annocuments = await press_scraping_website(NORTH_INDIA["HimachalPradesh"][0])
+        return [*press_annocuments]
     except Exception as e : 
         print("Erro in GetHimachalPradesh",e)
         return []

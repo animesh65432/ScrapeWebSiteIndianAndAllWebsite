@@ -3,8 +3,8 @@ from .utils import scarpe_website
 
 async def GetUttarPradeshAnnoucements():
     try :
-        print("Scraping Uttar Pradesh Announcements...")
-        return await scarpe_website(NORTH_INDIA["UttarPradesh"])
+        press = await scarpe_website(NORTH_INDIA["UttarPradesh"][0])
+        return [*press]
     except Exception as e :
         print("GetUttarPradeshAnnoucements",e)
         return []

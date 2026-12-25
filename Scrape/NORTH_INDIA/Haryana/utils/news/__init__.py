@@ -1,6 +1,7 @@
 import asyncio
 from datetime import datetime
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 from config.create_driver import create_driver
 from config.safe_quit import safe_quit
@@ -42,7 +43,7 @@ async def scrape_website(url):
             except ValueError:
                 date = None
 
-            check_date = datetime.now().date().isoformat()
+            check_date = datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
 
             if date != check_date:
                 continue
@@ -53,8 +54,7 @@ async def scrape_website(url):
                 "pdf_link": link,
                 "state": "Haryana",
             })
-
-        print(f"Scraped {len(results)} announcements")
+            
         return results
 
     except Exception as e:

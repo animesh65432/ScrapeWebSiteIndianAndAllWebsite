@@ -1,6 +1,7 @@
 import asyncio
 from datetime import datetime
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 from config.create_driver import create_driver
 from config.safe_quit import safe_quit
@@ -40,7 +41,7 @@ async def scrape_website(url):
 
             pdf_link_el = announcement_row[5]
             pdf_link = pdf_link_el.find("a")["href"]
-            current_date = datetime.now().date()
+            current_date = datetime.now(ZoneInfo("Asia/Kolkata")).date()
             announcement_date = datetime.strptime(
                 date_str, 
                 "%d/%m/%Y"
@@ -56,6 +57,7 @@ async def scrape_website(url):
                     "title": title,
                     "date": date_str,
                     "pdf_link": urljoin(url, pdf_link),
+                    "state": "Haryana",
                 })
 
 

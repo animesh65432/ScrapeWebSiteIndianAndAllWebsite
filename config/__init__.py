@@ -15,36 +15,29 @@ NORTH_INDIA = {
     ],
     "HimachalPradesh": [
         "http://himachalpr.gov.in/pressrelease.aspx",
-        "https://hprca.hp.gov.in/latest-notifications",
     ],
     "JammuAndKashmir": [
+        "https://home.jk.gov.in/orders.html",
         "https://home.jk.gov.in/notifications.html",
-        "https://jkssb.nic.in/Advertisement.html",
-        "https://jakemp.nic.in/"
+        "https://home.jk.gov.in/circulars.html"
     ],
     "Punjab": [
         "https://punjab.gov.in/impnotifications/",
         "https://punjab.gov.in/recruitments/",
-        "https://ppsc.gov.in/",
-        "https://transport.punjab.gov.in/en/whats-new/"
+        "https://ppsc.gov.in"
     ],
     "Haryana": [
         "https://csharyana.gov.in/latestnew",
         "https://haryanahealth.gov.in/notice-category/recruitments/",
-        "https://haryanapolice.gov.in/PressRelease",
         "https://ulbharyana.gov.in/Home/CitizenCorner"
     ],
     "UttarPradesh": [
-        "https://uppsc.up.nic.in/",
-        "https://uppsc.up.nic.in/FooterPages/Upcoming-Exams",
-        "https://dgmh.up.gov.in/en/DetailsLatestNews"
-
+        "https://information.up.gov.in/cm_press_release_details.aspx"
     ],
     "Uttarakhand": [
         "https://governoruk.gov.in/category/press-release/",
         "https://sssc.uk.gov.in/document-category/recuritment-notification/",
         "https://psc.uk.gov.in/candidate-corner/recruitment",
-        "https://psc.uk.gov.in/"
     ],
     "Chandigarh": [
         "https://chandigarh.gov.in/whatsnew",

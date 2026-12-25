@@ -16,8 +16,6 @@ async def scarpe_website(url):
             driver = None
             return []
         
-        print("Page loaded successfully")
-        
         loop = asyncio.get_event_loop()
         html = await loop.run_in_executor(None, lambda: driver.page_source)
 
@@ -34,6 +32,7 @@ async def scarpe_website(url):
         announcements = []
 
         for annoucement in annoucements_htmllist :
+            print("Processing announcement:", annoucement)
             title = annoucement.find("a").getText(strip=True)
             link = annoucement.find("a")['href']
             date_str = annoucement.find_all("td")[2].getText(strip=True)

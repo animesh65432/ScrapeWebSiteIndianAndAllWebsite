@@ -1,7 +1,8 @@
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
-from datetime import datetime, timedelta 
+from datetime import datetime
 import re
 from utils.load_with_retry import load_with_retry
 from config.safe_quit import safe_quit
@@ -35,7 +36,7 @@ async def scrape_website(url: str):
             date_match = re.search(r"Date:\s*(\d{2}-\d{2}-\d{4})", date_text)
             date = datetime.strptime(date_match.group(1), "%d-%m-%Y").date()
             link_text = notification.find("a",class_="tab-view")
-            check_date = datetime.now().date()
+            check_date = datetime.now(ZoneInfo("Asia/Kolkata")).date()
 
             link = urljoin(url, link_text["href"]) if link_text and link_text.get("href") else ""
 

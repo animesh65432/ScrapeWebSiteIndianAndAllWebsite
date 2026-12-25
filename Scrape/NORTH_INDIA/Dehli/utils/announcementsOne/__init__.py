@@ -1,4 +1,5 @@
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
@@ -37,7 +38,7 @@ async def scrape_website(url: str):
             link_el = notification.find("a", {"class": "tab-view"})
             date_match = re.search(r"Date:\s*(\d{2}-\d{2}-\d{4})", date_text)
             date = datetime.strptime(date_match.group(1), "%d-%m-%Y").date()
-            check_date = datetime.now().date()
+            check_date = datetime.now(ZoneInfo("Asia/Kolkata")).date()
             link = link_el.get("href")
             full_url = urljoin("https://dsssb.delhi.gov.in", link)
 
