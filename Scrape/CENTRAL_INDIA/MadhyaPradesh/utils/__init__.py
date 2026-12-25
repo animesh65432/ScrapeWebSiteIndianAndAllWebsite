@@ -1,7 +1,8 @@
 from bs4 import BeautifulSoup
+from urllib.parse import quote
 from datetime import datetime
 from utils.hindi_months import hindi_months
-from ..utils import scrape_content
+from .scrape_content import scrape_content
 from  config.create_driver import create_driver
 from utils.load_with_retry import load_with_retry
 from config.safe_quit import safe_quit
@@ -46,17 +47,19 @@ async def scrape_website(url: str):
             dt = datetime.strptime(f"{day}-{month}-{year} {time_str}", "%d-%m-%Y %H:%M")
             today = datetime.now()
             link = ann.find_all('td')[1].find('a')['href'].strip()
+            safe_link = quote(link, safe=":/?&=%#")
             print(f"Found announcement: {title} dated {dt.date()} with link {link}")
 
             if today.date() == dt.date() and title and link:
                 announcement = {
                     "title": title,
-                    "link": link,
+                    "link": safe_link,
                     "state": "MadhyaPradesh",
                     "content": await scrape_content(link) 
                 }
-
                 announcements.append(announcement)
+
+        print(f"✅ MadhyaPradesh: Added {announcements} announcements")
         
         return announcements
     except Exception as e:

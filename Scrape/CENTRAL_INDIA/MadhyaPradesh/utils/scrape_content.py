@@ -1,4 +1,5 @@
 from config.create_driver import create_driver
+import re
 from bs4 import BeautifulSoup
 from  utils.load_with_retry import load_with_retry
 from config.safe_quit import safe_quit
@@ -72,8 +73,10 @@ async def scrape_content(url: str):
         
         # Clean up extra blank lines
         final_content = "\n".join([line for line in final_content.split("\n") if line.strip() or line == ""])
-        
-        return final_content
+
+        clean = re.sub(r"\s+", " ", final_content).strip()
+
+        return clean
         
     except Exception as e:
         print("Error in scrape_content:", e)

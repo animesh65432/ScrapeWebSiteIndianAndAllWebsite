@@ -1,3 +1,5 @@
+from zoneinfo import ZoneInfo
+
 from selenium.webdriver.common.by import By
 from datetime import datetime
 from utils.load_with_retry import load_with_retry
@@ -18,7 +20,7 @@ async def scrape_website(url: str):
         cards = driver.find_elements(By.CSS_SELECTOR, ".col-lg-6.col-md-6.col-12")
 
         results = []
-        today = datetime.today().date()
+        today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
 
         for card in cards:
             try:
@@ -26,6 +28,9 @@ async def scrape_website(url: str):
                 date_text = card.find_element(By.CSS_SELECTOR, ".date p").text.strip()
                 # Example: "02 Dec, 2025"
                 date_obj = datetime.strptime(date_text, "%d %b, %Y").date()
+                
+                if date_obj != today :
+                    continue
 
 
                 # Extract title
@@ -34,29 +39,31 @@ async def scrape_website(url: str):
                 # Extract PDF link if exists
                 link_tag = card.find_elements(By.CSS_SELECTOR, ".notification-item")
                 pdf_link = None
-
+                
                 if link_tag:
-                    link = link_tag[0].get_attribute("href")
-                    if link.startswith("/"):
-                        pdf_link = "https://cgstate.gov.in" + link
-                    else:
-                        pdf_link = link
+                     link = link_tag[0].get_attribute("href")
+                
+                if link and not link.startswith("javascript:"):
+                    pdf_link = "https://cgstate.gov.in" + link if link.startswith("/") else link
 
-                if date_obj != today:
+                if pdf_link is None:
                     continue
-
 
                 results.append({
                     "title": title,
-                    "pdf_link": pdf_link,
+                    "download_pdf_link": pdf_link,
                     "state": "Chhattisgarh"
                 })
+                
 
             except Exception as e:
                 print("Card processing error:", e)
                 continue
 
         await safe_quit(driver)
+
+        print(f"✅ Chhattisgarh: Added {results} announcements")
+        
         return results
 
     except Exception as e:

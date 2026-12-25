@@ -170,11 +170,12 @@ WEST_INDIA = {
 }
 
 CENTRAL_INDIA = {
-    "MadhyaPradesh": {
-    },
-    "Chhattisgarh": {
+    "MadhyaPradesh": [
+        "https://mp.gov.in/news-details"
+    ],
+    "Chhattisgarh": [
         "https://cgstate.gov.in/en/all-notification?keyword=&dept=0&nType=0",
-    },
+    ]
 }
 
 config = {
