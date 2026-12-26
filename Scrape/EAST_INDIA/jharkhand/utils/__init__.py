@@ -1,11 +1,14 @@
+from zoneinfo import ZoneInfo
+
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
+from urllib.parse import urljoin
 from datetime import datetime
 from utils.load_with_retry import load_with_retry
 from config.safe_quit import safe_quit
 import asyncio
 
-async def scrape_website(url: str) -> list:
+async def scrape_website(url: str,base_url:str) -> list:
     driver = None
 
     try:
@@ -26,60 +29,34 @@ async def scrape_website(url: str) -> list:
         driver = None
         
         soup = BeautifulSoup(html, "html.parser")
-        
-        # Find the table with notices
-        table = soup.find("table", {"class": "table table-bordered table-responsive"})
-        
-    
-        if not table:
-            print("Table not found!")
-            return []
-        
+
+        annoucementLists = soup.find("table").find("tbody").find_all("tr")
+        print("row",annoucementLists[0])
+
         notices = []
-        rows = table.find("tbody").find_all("tr")
-        
-        # Calculate date range (yesterday to today)
-        today = datetime.now().date()
-        
 
-        for row in rows:
-            cells = row.find_all("td")
-            
-            if len(cells) >= 8:
-                department = cells[1].get_text(strip=True)
-                title = cells[2].get_text(strip=True)
-                reference_date = cells[4].get_text(strip=True)
-                
-                # Extract view link
-                view_link = cells[6].find("a")
-                view_url = None
-                if view_link:
-                    href = view_link.get("href")
-                    if href:
-                        view_url = f"https://www.jharkhand.gov.in{href}" if href.startswith("/") else href
-                
-                # Date filtering
-                try:
-                    notice_date = datetime.strptime(reference_date, "%d/%m/%Y").date()
-                    
-                    # Skip if outside date range (yesterday to today)
-                    if notice_date != today:
-                        continue
-                    
-                    notice = {
-                        "department": department,
-                        "title": title,
-                        "pdf_link": view_url,
-                        "state": "Jharkhand"
-                    }
-                    
-                    notices.append(notice)
+        for annoucement in annoucementLists :
+            row = annoucement.find_all("td")
+            title_el = row[1]
+            date_el =  row[2]
+            link_el = row[4].find("a")
 
-                    
-                except ValueError:
-                    print(f"Invalid date format: {reference_date}")
-                    continue
-        
+            title =title_el.get_text(strip=True)
+            date = date_el.get_text(strip=True)
+            link = link_el.get("href")
+            url = urljoin(base_url, link)
+
+            parsed_date = datetime.strptime(date, "%d %B, %Y").date()
+            today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+
+            if parsed_date == today :
+                notices.push({
+                    "title":title,
+                    "pdf_link":url,
+                    "state" :"Jharkhand"
+                })
+
+
         return notices
 
     except Exception as e:

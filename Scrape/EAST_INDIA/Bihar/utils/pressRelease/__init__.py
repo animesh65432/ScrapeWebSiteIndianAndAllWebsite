@@ -23,7 +23,6 @@ async def scrape_website(url: str):
 
         soup = BeautifulSoup(html, 'html.parser')
 
-        # Get current date in the format used by the website (DD/MM/YYYY)
         current_date = datetime.now().strftime("%d/%m/%Y")
 
 

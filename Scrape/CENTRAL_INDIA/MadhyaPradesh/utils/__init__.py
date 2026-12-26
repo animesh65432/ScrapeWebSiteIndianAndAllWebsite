@@ -58,9 +58,7 @@ async def scrape_website(url: str):
                     "content": await scrape_content(link) 
                 }
                 announcements.append(announcement)
-
-        print(f"✅ MadhyaPradesh: Added {announcements} announcements")
-        
+    
         return announcements
     except Exception as e:
         print(f"scrape_madhya_pradesh error: {e}")

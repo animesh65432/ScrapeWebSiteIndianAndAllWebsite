@@ -96,24 +96,22 @@ SOUTH_INDIA = {
     },
 }
 EAST_INDIA = {
-    "WestBengal": {
+    "WestBengal": [
         "https://home.wb.gov.in/notification",
-        "https://par.wb.gov.in/downloads.php",
-    },
-    "Odisha": {
+    ],
+    "Odisha": [
         "https://home.odisha.gov.in/notifications/home-office-order",
-    },
-    "Jharkhand": {
-        "https://jharkhand.gov.in/Home/DocumentList?doctype=eccbc87e4b5ce2fe28308fd9f2a7baf3&subdoctype=1679091c5a880faf6fb5e6087eb1b2dc",
-    },
-
-    "Bihar": {
+    ],
+    "Jharkhand": [
+        "https://cm.jharkhand.gov.in/press-release",
+    ],
+    "Bihar": [
         "https://governor.bih.nic.in/press-release/",
         "https://betastate.bihar.gov.in/iprdwebsite/DyPageView?PageTitleID=1571",
-    },
-    "Sikkim": {
+    ],
+    "Sikkim": [
         "https://www.sikkim.gov.in/media/notification-circular",
-    },
+    ]
 }
 
 NORTHEAST_INDIA = {

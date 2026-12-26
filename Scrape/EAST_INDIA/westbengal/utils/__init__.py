@@ -1,3 +1,4 @@
+from zoneinfo import ZoneInfo
 from config.create_driver import create_driver
 from bs4 import BeautifulSoup
 import re
@@ -14,7 +15,7 @@ async def scrape_website(url: str) -> dict:
         html = driver.page_source
 
 
-        if not await load_with_retry(driver, url,html_element="#ContentPlaceHolder1_grid_News",part="east_India" ,retries=3, delay=3):
+        if not await load_with_retry(driver, url,html_element="table",part="east_India" ,retries=3, delay=3):
             print("❌ Page failed to load after 3 retries")
             await safe_quit(driver=driver)
             return []
@@ -27,43 +28,40 @@ async def scrape_website(url: str) -> dict:
 
         soup = BeautifulSoup(html, "html.parser")
 
-        news_table = soup.find(id="ContentPlaceHolder1_grid_News")
+        annoucementLists = soup.find("table",id="DataTables_Table_0").find("tbody").find_all("tr")
 
+        announcements = []
 
-        if not news_table:
-            return []
+        for annoucement in annoucementLists:
+            annoucement_row = annoucement.find_all("td")
+            date = annoucement_row[2].get_text(strip=True)
+            title = annoucement_row[3].get_text(strip=True)
+            link_el = annoucement_row[5].find("a",href=True)
 
-        news_items = []
-        tbody = news_table.find("tbody")
-        rows = tbody.find_all("tr") if tbody else news_table.find_all("tr")
-        
-        today = datetime.now().date()
+            if link_el:
+                link = link_el["href"]
+            else:
+                link = None
 
-        for row in rows:
-            if row.find("th"):
+            if link is None :
                 continue
 
-            date_tag = row.find("h5", class_="text-primary")
-            content_tag = row.find("p", class_="text-muted")
+            today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
 
-            date_str = date_tag.get_text(strip=True) if date_tag else ""
-            content = content_tag.get_text(strip=True) if content_tag else ""
-
-            # Validate date string format
-            if not re.match(r"^\d{2}-\d{2}-\d{4}$", date_str):
+            try:
+                date_obj = datetime.strptime(date, "%d/%m/%Y").date()
+            except ValueError:
+                print(f"❌ Invalid date format: {date}")
                 continue
 
-            news_date = datetime.strptime(date_str, "%d-%m-%Y").date()
-
-            if news_date == today and content:
-                news_items.append({
-                    "content": content,
-                    "state": "WestBengal",
-                    "link": url,
-                    "title" :content
+            if date_obj == today :
+                announcements.append({
+                    "title": title,
+                    "pdf_link": link,
+                    "state": "WestBengal"
                 })
 
-        return news_items
+        return announcements
 
     except Exception as e:
         print(f"scrape_website error: {e}")

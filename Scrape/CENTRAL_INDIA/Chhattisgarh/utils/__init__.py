@@ -1,5 +1,4 @@
 from zoneinfo import ZoneInfo
-
 from selenium.webdriver.common.by import By
 from datetime import datetime
 from utils.load_with_retry import load_with_retry
@@ -62,8 +61,6 @@ async def scrape_website(url: str):
 
         await safe_quit(driver)
 
-        print(f"✅ Chhattisgarh: Added {results} announcements")
-        
         return results
 
     except Exception as e:
