@@ -3,9 +3,7 @@ from config import SOUTH_INDIA
 
 async def GetAllTelanganaAnnoucements():
     try :
-        print("Scraping Telangana Announcements...")
-        
-        return await scrape_website(SOUTH_INDIA["Telangana"])
+        return await scrape_website(SOUTH_INDIA["Telangana"][0])
     except Exception as e :
         print("GetAllTelanganaAnnoucements",e)
         return []

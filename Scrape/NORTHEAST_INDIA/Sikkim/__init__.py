@@ -4,8 +4,8 @@ from .utils import scrape_website
 async def GetSikkimAnnouncements():
     try:
         print("Scraping Sikkim Announcements...")
-        
-        return await scrape_website(NORTHEAST_INDIA["Sikkim"])
+        press = await scrape_website(NORTHEAST_INDIA["Sikkim"][0])
+        return [*press]
     except Exception as e:
         print("Error in GetSikkimAnnouncements", e)
         return []

@@ -1,8 +1,7 @@
 from config.create_driver import create_driver
 from utils.load_with_retry import load_with_retry
 from bs4 import BeautifulSoup
-from datetime import datetime, timedelta
-from .scrape_content import scrape_content
+from datetime import datetime
 from config.safe_quit import safe_quit
 import asyncio
 
@@ -11,7 +10,7 @@ async def scrape_website(url: str):
     try:
         driver = await create_driver()
         
-        if await load_with_retry(driver, url, html_element=".elementor-post",part="south_india",retries=3, delay=3) is False:
+        if await load_with_retry(driver, url, html_element="div",part="south_india",retries=3, delay=3) is False:
             print("❌ Page failed to load after 3 retries")
             await safe_quit(driver=driver)
             return []
@@ -24,41 +23,34 @@ async def scrape_website(url: str):
         await safe_quit(driver=driver)
         driver = None
 
-        # Best, reliable selector
-        articleLists = soup.find_all("article", class_="elementor-post")
+        announcementsLists = soup.find("table",class_="table table-striped").find("tbody").find_all("tr")
 
         announcements = []
-        today = (datetime.today() - timedelta(days=2)).date()
 
-        for article in articleLists:
-            link = article.find("a")["href"]
+        for announcement in announcementsLists:
+            annoucement_row = announcement.find_all("td")
+            date_el = annoucement_row[1]
+            title_el = annoucement_row[2]
+            link_el = annoucement_row[3].find("a")
 
-            title = (
-                article.find("h3", class_="elementor-post__title")
-                .find("a")
-                .get_text(strip=True)
-            )
+            date_str = date_el.text.strip()
+            title = title_el.text.strip()
 
-            date_str = article.find("span", class_="elementor-post-date").get_text(strip=True)
+            today = datetime.now().date()
+            date_obj = datetime.strptime(date_str, "%d-%m-%Y").date()
 
-            # Convert to datetime
-            try:
-                parsed_date = datetime.strptime(date_str, "%B %d, %Y").date()
-            except:
+            link = link_el is not None and link_el.get("href") or None
+
+            if link is None:
+                print(f"⚠️  No link found for announcement: {title}")
                 continue
 
-            # Check date match
-            if parsed_date == today:
+            if date_obj == today:
                 announcements.append({
+                    "date": date_str,
                     "title": title,
-                    "link": link,
-                    "state": "Telangana",
-                    "content": await scrape_content(link)
+                    "pdf_link": link
                 })
-
-        # If no announcements for today
-        if not announcements:
-            return []
 
         return announcements
 

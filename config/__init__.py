@@ -48,45 +48,33 @@ NORTH_INDIA = {
 
 SOUTH_INDIA = {
     "Karnataka": [
-        "https://kpsconline.karnataka.gov.in/Notification/LandingPageNotificationslist",
-        "https://varthe.karnataka.gov.in/news",
-        "https://gst.karnataka.gov.in/OtherNotifications.aspx",
-        "https://kseab.karnataka.gov.in/173/SSLC%20Circular/en",
-        "https://kseab.karnataka.gov.in/172/SSLC%20Notification/en",
         "https://dtek.karnataka.gov.in/72/departmental-circulars/en",
+        "https://gst.karnataka.gov.in/OtherNotifications.aspx",
+        "https://varthe.karnataka.gov.in/news",
+        "https://kpsconline.karnataka.gov.in/Notification/LandingPageNotificationslist"
     ],
-    "Kerala": {
+    "Kerala": [
         "https://kerala.gov.in/newsandannouncements",
-        "https://www.keralapsc.gov.in/examination-notification",
-        "https://www.keralapsc.gov.in/notifications",
-        "https://www.keralapsc.gov.in/latest",
-        "https://www.keralapsc.gov.in/result-notifications?tid=All&page=1",
-        "https://etenders.kerala.gov.in/nicgep/app?component=clear&page=FrontEndLatestActiveTenders&service=direct"
-    },
-    "TamilNadu": {
+        "https://www.keralapsc.gov.in/examination-notification"
+    ],
+    "TamilNadu": [
         "https://www.tn.gov.in/press_release.php",
         "https://www.tn.gov.in/go.php?dep_id=OQ==&year=MjAyNg==",
         "https://www.tnpsc.gov.in/English/press_releases.aspx",
-        "https://tntenders.gov.in/",
-        "https://trb.tn.gov.in/notification.php",
         "https://tcp.tn.gov.in/gos"
-    },
-    "Telangana": {
-        "https://www.telangana.gov.in/news",
+    ],
+    "Telangana": [
         "https://tnpsc.gov.in/English/press_releases.aspx",
-    },
-    "AndhraPradesh": {
+    ],
+    "AndhraPradesh": [
         "https://goir.ap.gov.in",
-        "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications",
-        "https://portal-psc.ap.gov.in/Announcements",
-    },
-    "Puducherry": {
-        "https://www.py.gov.in/whats-new",
+        "https://portal-psc.ap.gov.in/HomePages/RecruitmentNotifications"
+    ],
+    "Puducherry": [
         "https://www.py.gov.in/gos-and-notification",
         "https://www.py.gov.in/recruitment",
-        "https://www.py.gov.in/archive-recruitment",
         "https://dpar.py.gov.in/Scroll.htm",
-    },
+    ],
     "Lakshadweep": {
         "https://lakshadweep.gov.in/notifications/",
     },
@@ -115,36 +103,29 @@ EAST_INDIA = {
 }
 
 NORTHEAST_INDIA = {
-    "Assam": {
+    "Assam": [
         "https://assam.gov.in/latest-updates-list-page",
-        "https://apscrecruitment.in/#/auth/landing"
-    },
-    "ArunachalPradesh": {
-        "https://arunachalpradesh.gov.in/advertiesment-notice.php",
-        "https://arunachalipr.gov.in/press-releases?page=4"
-    },
-    "Manipur": {
-        "https://imphalwest.nic.in/document-category/homepage-notification",
-        "https://mpscmanipur.gov.in/whats_new.html"
-    },
-    "Meghalaya": {
-    },
-    "Mizoram": {
+    ],
+    "ArunachalPradesh": [
+        "https://arunachalpradesh.gov.in/advertiesment-notice.php"
+    ],
+    "Manipur": [
+    ],
+    "Meghalaya": [
+    ],
+    "Mizoram": [
         "https://dipr.mizoram.gov.in/posts",
-        "https://mpsc.mizoram.gov.in/page/advertisement-2026-2027",
-    },
-    "Nagaland": {
-        "https://nagaland.gov.in/news",
-        "https://npsc.nagaland.gov.in/latest-updates"
-    },
-    "Sikkim": {
+    ],
+    "Nagaland": [
+        "https://nagaland.gov.in/news"
+    ],
+    "Sikkim": [
         "https://www.sikkim.gov.in/media/news-announcement",
         "https://www.spscskm.gov.in/"
-    },
-    "Tripura": {
-        "https://tpsc.tripura.gov.in/",
+    ],
+    "Tripura": [
         "https://ica.tripura.gov.in/press-release"
-    },
+    ]
 }
 
 WEST_INDIA = {

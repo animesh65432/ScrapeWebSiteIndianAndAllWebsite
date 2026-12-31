@@ -1,10 +1,11 @@
 from config import NORTHEAST_INDIA
-from .utils import scrape_website
+from .utils.press import scrape_website as scrape_press
 
 async def GetArunachalPradeshAnnoucements():
     try :
-        print("Scraping ArunachalPradesh Announcements...")
-        return await scrape_website(NORTHEAST_INDIA["Arunachalpradesh"])
+        press = await scrape_press(NORTHEAST_INDIA["ArunachalPradesh"][0])
+        print("ArunachalPradesh_Annoucements",press)
+        return [*press]
     except Exception as e :
         print("ArunachalPradesh_Annoucements Eroor",e)
         return []

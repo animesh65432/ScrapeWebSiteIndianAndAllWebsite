@@ -1,10 +1,10 @@
 from config import SOUTH_INDIA
-from .utils import scrape_website
+from .utils.Announcements import scrape_website as scrape_announcements
 
 async def GetAndhrapradeshAnnoucements():
     try :
-        print("Scraping Andhrapradesh Announcements...")
-        return await scrape_website(SOUTH_INDIA["Andhrapradesh"])
+        announcements = await scrape_announcements(SOUTH_INDIA["AndhraPradesh"][0])
+        return [*announcements]
     except Exception as e :
         print("Error in GetAndhrapradeshAnnoucements",e)
         return []
