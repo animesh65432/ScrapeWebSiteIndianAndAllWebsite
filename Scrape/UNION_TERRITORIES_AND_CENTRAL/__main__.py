@@ -19,10 +19,10 @@ async def GetUnionTerritoriesAndCentralAnnouncements():
     
     # List of scrapers to run
     scrapers = [
-        ("AndamanNicobarIslands", GetAndamanNicobarIslandsAnnoucements),
-        ("DadraandNagarHaveliDamanDiu", GetDadraandNagarHaveliDamanDiuAnnoucements),
-        ("IndianGovt", GetAllIndianGovtAnnouncements),
-        ("Ladakh", GetAllLadakhAnnoucements),
+        # ("AndamanNicobarIslands", GetAndamanNicobarIslandsAnnoucements),
+        # ("DadraandNagarHaveliDamanDiu", GetDadraandNagarHaveliDamanDiuAnnoucements),
+        # ("IndianGovt", GetAllIndianGovtAnnouncements),
+        # ("Ladakh", GetAllLadakhAnnoucements),
         ("Lakshadweep", GetLaskhadweepAnnoucements),
     ]
     

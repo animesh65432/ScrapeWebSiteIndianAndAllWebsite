@@ -1,656 +1,712 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="expires" content="0">
-    <meta http-equiv="refresh" content="60">
-
-    <title>What's New</title>
-    <link rel="shortcut icon" href="/ss1/j.ico">
-    <base target="_blank">
-
-    <style type="text/css">
-        <!--
-        body {
-            background-color: #CDFFB4;
-            margin: 0;
-            padding: 0;
-            border: 0;
-        }
-
-        /* FONT COLORS */
-
-        div {
-            color: #000000;
-            font: 11px arial, sans-serif;
-            font-weight: normal;
-        }
-
-        .title {
-            color: #0033FF;
-            font: 12px arial, sans-serif;
-            font-weight: bold;
-        }
-
-        #NewsDiv {
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: auto;
-        }
-
-        /* PAGE LINK COLORS */
-
-        a:link {
-            color: #0033FF;
-            text-decoration: none;
-        }
-
-        a:visited {
-            color: #6633FF;
-            text-decoration: none;
-        }
-
-        a:active {
-            color: #0033FF;
-            text-decoration: none;
-        }
-
-        a:hover {
-            color: #6699FF;
-            text-decoration: underline;
-        }
-        -->
-    </style>
-
-
-    <script type="text/javascript">
-
-
-        var scrollspeed = 1;		// SET SCROLLER SPEED 1 = SLOWEST
-        var speedjump = 30;		// ADJUST SCROLL JUMPING = RANGE 20 TO 40
-        var startdelay = 5; 		// START SCROLLING DELAY IN SECONDS
-        var nextdelay = 0; 		// SECOND SCROLL DELAY IN SECONDS 0 = QUICKEST
-        var topspace = 0;		// TOP SPACING FIRST TIME SCROLLING
-        var frameheight = 204;		// IF YOU RESIZE THE WINDOW EDIT THIS HEIGHT TO MATCH
-
-
-        current = (scrollspeed);
-
-
-        function HeightData() {
-            AreaHeight = dataobj.offsetHeight;
-            if (AreaHeight === 0) {
-                setTimeout("HeightData()", (startdelay * 1000));
-            } else {
-                ScrollNewsDiv();
-            }
-        }
-
-        function NewsScrollStart() {
-            dataobj = document.all ? document.all.NewsDiv : document.getElementById("NewsDiv");
-            dataobj.style.top = topspace + 'px';
-            setTimeout("HeightData()", (startdelay * 1000));
-        }
-
-        function ScrollNewsDiv() {
-            dataobj.style.top = parseInt(dataobj.style.top) - scrollspeed + 'px';
-            if (parseInt(dataobj.style.top) < AreaHeight * (-1)) {
-                dataobj.style.top = frameheight + 'px';
-                setTimeout("ScrollNewsDiv()", (nextdelay * 1000));
-            } else {
-                setTimeout("ScrollNewsDiv()", speedjump);
-            }
-        }
-
-
-
-        // END HIDE CODE -->
+    <meta charset="utf-8" />
+    <link href="/logos/mpsc.png" rel="icon" sizes="56x56" type="image/png" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="#000000" name="theme-color" />
+    <meta content="Official Maharashtra Public Service Commission (MPSC) website" name="description" />
+    <link href="/logo192.png" rel="apple-touch-icon" />
+    <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        referrerpolicy="no-referrer" rel="stylesheet" />
+    <title>
+        MPSC
+    </title>
+    <link href="/static/css/2.a7e14c7e.chunk.css" rel="stylesheet" />
+    <link href="/static/css/main.abcbbdef.chunk.css" rel="stylesheet" />
+    <script charset="utf-8" src="/static/js/7.a5bb5644.chunk.js">
     </script>
-
+    <script charset="utf-8" src="/static/js/3.3918f973.chunk.js">
+    </script>
+    <link href="/static/css/5.a683da8f.chunk.css" rel="stylesheet" type="text/css" />
+    <script charset="utf-8" src="/static/js/5.de0c5340.chunk.js">
+    </script>
 </head>
 
-<body onmouseover="scrollspeed=0" onmouseout="scrollspeed=current" onload="NewsScrollStart();">
-
-    <div id="NewsDiv" style="text-align: justify; padding: 5px; top: 0px;">
-
-        <br><br>
-        <center>
-            <font size="2" face="verdana"><b>
-
-                    <script language="JavaScript">< !--
-
-                            function makeArray() {
-                                for (i = 0; i < makeArray.arguments.length; i++)
-                                    this[i + 1] = makeArray.arguments[i];
-                            }
-
-                        var modifiedMonth = new makeArray('January', 'February', 'March', 'April',
-                            'May', 'June', 'July', 'August', 'September',
-                            'October', 'November', 'December');
-
-                        var modifiedDate = new Date(document.lastModified);
-
-                        document.write('Last Updated: ' + modifiedMonth[modifiedDate.getMonth() + 1] + ' ' +
-                            modifiedDate.getDate() + ', ' +
-                            modifiedDate.getFullYear());
-                    </script>Last Updated: December 30, 2026
-
-                </b></font>
-        </center> <br><br>
-        <font size="2" face="verdana">
-            <!-- SCROLLER CONTENT STARTS HERE -->
-
-            <a href="/SS2/Circulars/LiaisonDuty30Dec26.pdf">Sparing the services of Officials for Liaison Duty -
-                Orders - Issued [I.D. Note dated 30.12.2026]</a>
-            <p></p><br>
-
-
-            <a href="/CC/Transfer/TfrDriverLMV29Dec26.pdf">Transfer and posting of Drivers (LMV) - Orders -
-                Issued [Memorandum dated 29.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty28Dec26.pdf">Sparing the services of Officials for Liaison Duty -
-                Orders - Issued [I.D. Note dated 28.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuRepartPPA24Dec26.pdf">Deputation of Thiru S. Ilangovane, Superintendent
-                - Modification Orders - Issued [Order dated 24.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/ID.Note_24.12.26.pdf">Sparing the services of Officials for Liaison Duty -
-                Orders - Issued [I.D. Note dated 24.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/ID.Note1_24.12.26.pdf">Sparing the services of Thiru R. N. Navarajan Forbin,
-                Driver Gr.I, for Liaison Duty - Orders - Issued [I.D. Note dated 24.12.2026]</a>
-            <p></p><br>
-            <a href="/CC/Transfer/Memo_24.12.26.pdf">Transfer and posting of LDCs - Instructions / Relieving
-                Orders - Issued [Memorandum dated 24.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/Order_24.12.26.pdf">Deputation of Thiru C. Kannan, Superintendent, to work
-                in the Puducherry Planning Authority, Puducherry - Orders - Issued [Order dated 24.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TrfSupdt24Dec2026.pdf">Transfer and posting of Superintendents - Orders kept
-                in abeyance [Memorandum dated 24.12.2026]</a>
-            <p></p><br>
-
-            <a href="/SS2/Transfer/TrfSupdt23Dec2026.pdf">Transfer and posting of Superintendents - Orders -
-                Issued [Memorandum dated 23.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty23Dec26.pdf">Sparing the services of Thiru R. Kalaiezhilan,
-                Assistant for Liaison duty - Orders - Issued [ID Note dated 23.12.2026]</a>
-            <p></p><br>
-            <a href="/GC/Transfer/TfrMTS21Dec26.pdf">Transfer and posting of MTS (General) - Orders - Issued
-                [Memorandum dated 21.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrUDC21Dec26.pdf">Transfer and posting of UDCs - Orders - Issued [Memorandum
-                dated 18.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrRelUDC21Dec26.pdf">Transfer and posting of UDCs - Instructions / Relieving
-                Orders - Issued [Memorandum dated 18.12.2026]</a>
-            <p></p><br>
-            <a href="/CC/Circulars/SerPartDriver(LMV)18Dec26.pdf">Promotion to the post of Driver (LMV) Special
-                Grade - Service Particulars and Confidential Reports of Driver (LMV) Gr.I - Called for [ID
-                Note/Memo. dated 18.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty16Dec26.pdf">Sparing the services of the MTS (General) - Orders -
-                Issued [ID Note dated 16.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuCirPPCL14Dec26.pdf">Filling up of one post in Stenographer Gr.I and two
-                posts in Stenographer Gr. II in Puducherry Power Corporation Limited (PPCL), Karaikal on
-                deputation basis - Reg [Order dated 14.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty15Dec26.pdf">Sparing the services of officials/staff for Liaison
-                duty - Orders - Issued [ID Note dated 15.12.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.100_2026.pdf">IAS - Appointment of Dr. R. Giri Sankar, IAS as District
-                Collector, Karaikal [G.O. dated 14.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/SerPlaceLAS14Dec26.pdf">Placing the services of officers at the disposal of
-                the Legislative Assembly Secretariat – Orders – Issued [Memorandum dated 14.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty11Dec2026.pdf">Sparing the services of officials/staff for
-                Liaison duty - Orders - Issued [ID Note dated 11.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty11Dec26.pdf">Sparing the services of officials/staff for Liaison
-                duty - Orders - Issued [ID Note dated 11.12.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/ID.Note_09.12.26.pdf">Submission of Direct Recruitment requisitions to the UPSC
-                for the Calendar Year 2027 – Time schedule and instructions – Reg [ID Note dated 09.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Promotion/PrmPStoSPS09Dec2026.pdf">Promotion of Thiru. S. Siva, Private Secretary to
-                the post of Senior Private Secretary – Orders - Issued [Memorandum dated 09.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnYPC9Dec2026.pdf">Extension of deputation period to Thiru. Reyya
-                Srinivasu, Superintendent - Orders – Issued [Order dated 09.12.2026]</a>
-            <p></p><br>
-            <a href="/Exam/Recruitment/LDCE_UDC_08.12.26.pdf">Conduct of Limited Departmental Competitive
-                Examination (LDCE) for promotion to the post of 'UDC' [ID Note / Memo dated 08.12.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/Circular_04.12.26.pdf">CVO – Instructions for online submission of 'Immovable
-                Property Returns' by Group-A and B officers for the year ending 2026 [Circular dated
-                04.12.2026]</a>
-            <p></p><br>
-
-            <a href="/SS2/Circulars/DelhiGuestHouse7Dec26.pdf">Filling up of the posts of Superintendent and
-                Assistant in the O/o. Resident Commissioner, Puducherry House, New Delhi, on transfer basis -
-                Calling for willingness[Circular dated 05.12.2026]</a>
-            <p></p><br>
-            <a href="/CCD/Circulars/Circular_03.12.26.pdf">Use of India Post for postal requirements of
-                Departments / PSUs / Local Bodies – Reg [Circular dated 03.12.2026]</a>
-            <p></p><br>
-            <a href="/CC/Transfer/OM_04.12.26.pdf">Transfer and posting of Drivers (LMV) [O.M. dated
-                04.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TrfSupdt04Dec2026.pdf">Transfer and posting of Superintendents - Orders -
-                Issued [Memorandum dated 04.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrAsst4Dec2026.pdf">Transfer and posting of Assistants - Orders - Issued
-                [Memorandum dated 04.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuPPA04Dec2026.pdf">Deputation of Thiru M. Cadiravane, Superintendent to
-                work in the Puducherry Planning Authority, Puducherry - Orders - Issued [Order dated
-                04.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuBCP03Dec2026.pdf">Deputation of Thiru. V. Sakty Coumarane,
-                Superintendent to work as Commissioner Grade-I in Bahour Commune Panchayat, Puducherry - Orders
-                - Issued. [Order dated 03.12.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Circular_03.12.26.pdf">Tech Saksham Workshop for Puducherry UT on 11.12.2026
-                by NIC, Puducherry – Nomination of Officers – Called for – Reg [Circular dated 03.12.2026]</a>
-            <p></p><br>
-            <a href="/exam/result/competitive/UDC_Result_01.12.26.pdf"><b>Provisional Select List</b> for
-                recruitment to the post of 'Upper Division Clerk' - Combined Graduate Level Exam, 2025
-                [Notification dated 01.12.2026]</a>
-            <p></p><br>
-            <a href="/exam/result/competitive/FS_Result_01.12.26.pdf"><b>Provisional Select List</b> for
-                recruitment to the post of 'Field Supervisor' - Combined Graduate Level Exam, 2025 [Notification
-                dated 01.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/StenoTfrRel1Dec26.pdf">Transfer and posting of Stenographer Gr.II -
-                Instructions/Relieving Orders - Issued [Memorandum dated 01.12.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuOrderPONSHE1Dec26.pdf">Deputation of officials to work in Pondicherry
-                Society for Higher Education (PONSHE), Puducherry and various colleges functioning under its
-                control- Orders - Issued [Order dated 01.12.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.97_2026.pdf">PCS - Retirement of Thiru <b>V. Jaisankar</b>, Under Secretary
-                (Vigilance/ CCD/ Puducherry Examining Authority), Puducherry on superannuation [G.O. dated
-                01.12.2026]</a>
-            <p></p><br>
-
-            <a href="/SS1/GOs/GO.96_2026.pdf">PCS - Retirement of Thiru <b>R. Mounissamy</b>, Under Secretary
-                (Stationery &amp; Printing), Puducherry on superannuation [G.O. dated 30.11.2026]</a>
-            <p></p><br>
-            <a href="/CC/Deputation/DepuExtnYPA30Nov26.pdf"> Extension of Deputation in respect of Thiru.
-                Sreenivasu Dommeti, UDC in the Yanam Planning Authority, Yanam [Order dated 30.11.2026]</a>
-            <p></p><br>
-            <a href="GC/Circulars/ID.Note_30.11.26.pdf">Filling up of the post of LDC by promotion - Service
-                particulars of MTS called for [ID Note dated 30.11.2026]</a>
-            <p></p><br>
-            <a href="Exam/Circulars/Notice_30.11.26.pdf">Furnishing of 'South Zone, State Level &amp; District
-                Level Achievement Certificates' by Candidates under the Meritorious Sportsperson Category on or
-                before 10.12.2026 (3:00 PM) – Combined Graduate Level Examination and Combined Higher Secondary
-                Level Examination – 2025 &amp; 2026 – Reg [Notice dated 30.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Promotion/AsstAppOrder30Nov26.pdf">Offer of Appointment to the post of Assistant -
-                Orders - Issued [Memorandum dated 30.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnDRDA27Nov26.pdf">Ex-post facto approval for extension of deputation
-                period to Thiru. N. Selvamuthukumar, Superintendent for having served as Superintendent in
-                District Rural Development Agency (DRDA), Puducherry – Reg. [Order dated 27.11.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/ID.Note_25.11.26.pdf">Conduct Of Capsule training programme to LDCs/ UDCs
-                directly recruited in 2024 — Intimated — Reg [ID Note dated 25.11.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order1_24.11.26.pdf">IPS - Additional charge arrangement to the post of
-                Inspector General of Prisons, Puducherry [Order dated 24.11.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order2_24.11.26.pdf">PCS - Additional charge arrangement among PCS Officers
-                [Order dated 24.11.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Circular_24.11.26.pdf">Bal Vivah Mukt Bharat campaign - Taking of pledge
-                against child marriage on 27.11.2026 - Reg [Circular dated 24.11.2026]</a>
-            <p></p><br>
-
-            <a href="/exam/result/Competitive/Asst_LDCE_ Result23Nov26.pdf"> Notification of results for the
-                LDCE held for promotion to the post of 'Assistant' on 24.10.2026 [Notification dated
-                23.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/DP&amp;IC_LDCE23Nov2026.pdf">No Disciplinary Proceedings and Integrity
-                Certificates of UDCs provisionally selected for appointment to the post of Assistant through
-                LDCE [I.D. Note / Memo. dated 23.11.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Constitution_Day_2026.pdf">Celebration of 'Constitution Day' on 26.11.2026 -
-                Reg [Circular dated 23.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/trfPS21Nov2026.pdf">Transfer and posting of Thiru. P. Kumaran @ Prabakaran,
-                Private Secretary – Modification Orders – Issued. [Memorandum dated 21.11.2026]</a>
-            <p></p><br>
-            <a href="Exam/Circulars/Notification_23.11.26.pdf">Notification of Venue for conduct of Accounts
-                Test (Higher) on <b>29.11.2026</b> (Sunday - Both Sessions) to all regions of Puducherry and
-                Collection of Hall Ticket [Notification dated 23.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty19Nov26.pdf">Sparing the services of officials/staff for Liaison
-                duty - Orders - Issued [ID Note dated 19.11.2026]</a>
-            <p></p><br>
-            <a href="/RR/RRCellConsultant18Nov26.pdf">Application for engagement of Retired Govt. Officers as
-                Consultant in the Recruitment Rules Cell, DP&amp;AR, Puducherry - Called for [Notification dated
-                18.11.2026]</a>
-            <p></p><br>
-            <a href="/exam/CIRCULARS/Memo_17.11.26.pdf">Accountancy Test in Commercial Taxes Department -
-                Application called for - Reg [17.11.2026]</a>
-            <p></p><br>
-            <a href="/exam/CIRCULARS/Memo_13.11.26.pdf">Conduct of Departmental Test in Sales Tax Acts and Rules
-                - Application called for - Reg [13.11.2026]</a>
-            <p></p><br>
-            <a href="/exam/CIRCULARS/Circular_17.11.26.pdf">Cancellation of Accountancy Test - Intimated
-                [17.11.2026]</a>
-            <p></p><br>
-            <a href="/exam/CIRCULARS/Circular_13.11.26.pdf">Cancellation of Departmental Test in Sales Tax Act
-                and Rules - Intimated [13.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty16Nov26.pdf">Sparing the services of official for Liaison duty -
-                Orders - Issued [ID Note dated 16.11.2026]</a>
-            <p></p><br>
-            <a href="Exam/Circulars/Notification_13.11.26.pdf">Notification of Date and Venue for conduct of
-                Accounts Test (Higher) [Notification dated 13.11.2026]</a>
-            <p></p><br>
-            <a href="/GC/Transfer/Memo_13.11.26.pdf">Transfer and posting of MTS (General) [Memorandum dated
-                13.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrSteno10Nov26.pdf">Transfer and posting of Stenographer Gr.II - Orders -
-                Issued [Memorandum dated 10.11.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/CEL_2026.pdf">Common Eligibility List (CEL) of eligible DANICS and PCS
-                officers who are under zone of consideration for promotion to IAS of Joint AGMU Cadre (UT
-                Segment) - Select List of 2026 - Objections Called for [ID Note dated 06.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuRepartSR5Nov26.pdf">Repatriation of Thiru R. Sriganth, Assistant,
-                formerly working as Sub-Registrar in the Registration Department, Puducherry - Modification
-                order - Issued [Order dated 05.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrUDC5Nov26.pdf">Transfer and posting of UDC - Orders - Issued [Memorandum
-                dated 05.11.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_05.11.26.pdf">PCS - Additional charge arrangement for the post of
-                Deputy Secretary (AR Wing) and Member Secretary, Perunthalaivar Kamarajar Administrative
-                Training Institute, Puducherry [Order dated 05.11.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Quami_Ekta_Week_2026.pdf">Observance of 'National Unity Week' (Quami Ekta
-                Week) from 19 to 25 November, 2026 - Administering 'National Integration Pledge' [Circular dated
-                04.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrAsst4Nov26.pdf">Transfer and posting of Thiru G. Kumaravel, Assistant -
-                Orders - Issued [Memorandum dated 04.11.2026]</a>
-            <p></p><br>
-            <a href="/GC/Transfer/Memo_03.11.26.pdf">MTS - Transfer and posting of MTS (General/ Security)
-                [Memorandum dated 03.11.2026]</a>
-            <p></p><br>
-            <a href="/Exam/Circulars/Memo_02.11.26.pdf">Conduct of <b>'Accounts Test for Subordinate
-                    Officers'</b> - Applications called for [ID Note / Memorandum dated 02.11.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty2Nov26.pdf">Sparing the services of official for Liaison duty -
-                Orders - Issued [ID Note dated 02.11.2026]</a>
-            <p></p><br>
-
-            <a href="/CC/Deputation/DepuCirSWD28Oct26.pdf">Filling up of Welfare Organiser post in the Sainik
-                Welfare Department, Puducherry on deputation basis[Memorandum dated 28.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrMemo30Oct26.pdf">Transfer and posting of LDC / Steno. Gr.II / Assistant -
-                Orders - Issued [Memorandum dated 30.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Promotion/PrmStenoGr.ItoPS30Oct2026.pdf">Promotion of Stenographer Gr.I to the post of
-                Private Secretary - Orders - Issued [Memorandum dated 30.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TrfPS30Oct2026.pdf">Transfer and posting of Private Secretaries - Orders -
-                Issued [Memorandum dated 30.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnPIHMCT30Oct26.pdf">Extension of deputation period (VI Year) of
-                Thiru. G. Kumaran, U.D.C working at Pondicherry Institute of Hotel Management &amp; Catering
-                Technology (PIHM&amp;CT), Puducherry - Orders - Issued [Order dated 14.10.2026]</a>
-            <p></p><br>
-            <a href="/CC/Transfer/TfrLDC30Oct26.pdf">Transfer and posting of LDCs - Orders - Issued [Memorandum
-                dated 30.10.2026]</a>
-            <p></p><br>
-            <a href="/CC/Promotion/ApptOrderLDC30Oct26.pdf">Offer of Appointment to the post of LDC - Orders -
-                Issued [Memorandum dated 30.10.2026]</a>
-            <p></p><br>
-            <a href="/CC/Circulars/I.D.Note 29.10.26.pdf">Utilisation of the services of Drivers who are not
-                assigned driving duties due to non-availablity of vehicles in the Government Departments,
-                Offices, Public Sector Undertakings, Societies and Institution - Particulars - Called for - Reg.
-                [I.D. NOte dated 29.10.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/ID.Note_28.10.26.pdf">Conduct of Induction / Capsule training programme to LDCs
-                directly recruited in 2024 - Intimated [ID Note dated 28.10.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/ID1_28.10.26.pdf">AR Wing – Observation of Vigilance Awareness Week, 2026 –
-                Conduct of training programme on “Public Procurement” on the <b>forenoon of 29.10.2026</b> [ID
-                Note dated 28.10.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/ID2_28.10.26.pdf">AR Wing – Observation of Vigilance Awareness Week, 2026 –
-                Conduct of training programme on “IT &amp; Cyber Security and Cyber Hygiene” on the <b>afternoon
-                    of 29.10.2026</b> [ID Note dated 28.10.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/ID3_28.10.26.pdf">AR Wing – Observation of Vigilance Awareness Week, 2026 –
-                Conduct of training programme on “Conduct Rules and Conflict of Interest” on the <b>forenoon of
-                    30.10.2026</b> [ID Note dated 28.10.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/ID4_28.10.26.pdf">AR Wing – Observation of Vigilance Awareness Week, 2026 –
-                Conduct of training programme on “GeM-New Features and Functionalities” on the <b>afternoon of
-                    30.10.2026</b> [ID Note dated 28.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/SerPartLDC27Oct26.pdf">Service Particulars of LDCs for promotion to the post
-                of UDC - Called for- Reg [I.D. Note/Memorandum dated 27.10.2026]</a>
-            <p></p><br>
-            <a href="/CC/Circulars/SplRlxnGO26Oct26.pdf">Grant of Special relaxation to the Common Categories of
-                Ministerial Staff for declaring satisfactory completion of probationary period beyond the
-                maximum admissible period of 4 years - Orders - Issued. [G.O. dated 26.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty26Oct26.pdf">Sparing the services of officials/staff for Liaison
-                duty - Orders - Issued [ID Note dated 26.10.2026]</a>
-            <p></p><br>
-            <a href="/CC/Circulars/Circular_26.10.26.pdf">Amendment of RR for the posts of Driver (LMV) Gr-III,
-                Driver (HMV) Gr-III and Tractor Driver Gr-III - Comments of stake holders called for [Circular
-                dated 26.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Rashtriya_Sankalp_Diwas_2026.pdf">Observance of 'Rashtriya Sankalp Diwas' on
-                31.10.2026 [Circular dated 23.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_23.10.26.pdf">PCS - Additional charge arrangement for the post of Joint
-                Director (Admin.),Directorate of Industries &amp; Commerce, Puducherry [Order dated
-                23.10.2026]</a>
-            <p></p><br>
-            <a href="/Exam/Circulars/Circular_23.10.26.pdf">PEA - Transfer of Metal trunk boxes on free transfer
-                basis to Govt. Dept./ Institutions for office use [Circular dated 23.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDutyOrder22Oct26.pdf">Sparing the services of official/staff for
-                Liaison duty - Orders - Issued [ID Note dated 22.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnKPC21Oct26.pdf">Extension of deputation period (VI Year) of Thiru.
-                C. Venkadesh, U.D.C working at Karaikal Polytechnic College, Karaikal– Orders – Issued [Order
-                dated 22.10.2026]</a>
-            <p></p><br>
-            <a href="/CCD/Circulars/Circular_20.10.26.pdf">e-HRMS – Completion and Validation of Employee
-                Profiles and Mandatory Processing of Leave and Service-Related Matters through the e-HRMS Portal
-                [Circular dated 20.10.2026]</a>
-            <p></p><br>
-            <a href="/CIRCULARS/Circular_20.10.26.pdf">AR Wing - Sponsoring of officers for training programme
-                on thematic areas in connection with the observance of Vigilance Awareness Week, 2026 [Circular
-                dated 20.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/ID.Note_20.10.26.pdf">IPS – Mandatory Course Completion in iGOT Karmayogi
-                Portal and Comprehensive Assessment for IPS Officers for the year 2026-27 – Instructions to
-                officers concerned [ID Note dated 20.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty20Oct26.pdf">Sparing the services of official/staff for Liaison
-                duty - Orders - Issued [ID Note dated 20.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuRel20Oct26.pdf">Deputation of UDCs to work as Assistant in the Indira
-                Gandhi Medical College and Research Institute, Puducherry – Instructions / Relieving Orders -
-                Issued [Order dated 16.10.2026]</a>
-            <p></p><br>
-            <a href="/Exam/circulars/Notification_20.10.26.pdf">Notification for conduct of Limited Departmental
-                Competitive Examination for promotion to the post of 'Assistant' to be held on 24.10.2026
-                [Notification dated 20.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_20.10.26.pdf">PCS - Transfer and posting of PCS Officers [Order dated
-                20.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Promotion/PrmSupdt16Oct26.pdf">Promotion of Assistants to the post of Superintendent -
-                Orders - Issued [Memorandum dated 16.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Promotion/PrmDepuSupdt16Oct26.pdf">Promotion of Assistants to the post of
-                Superintendent - Orders - Issued [Memorandum dated 16.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrSupdt16Oct26.pdf">Transfer and posting of Superintendents - Orders -
-                Issued [Memo. dated 16.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_15.10.26.pdf">PCS - Additional charge arrangement for the post of
-                Commissioner, Pondicherry Municipality [Order dated 15.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty15Oct26.pdf">Sparing the services of officials/staff for Liaison
-                duty - Orders - Issued [I.D. Note dated 15.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrUDC14Oct26.pdf">Transfer and posting of UDCs - Orders - Issued [Memo.
-                dated 14.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnPPCL14Oct26.pdf">Ex-post facto approval for extension of deputation
-                period to Thiru. L. Karthik, Superintendent - Orders - Issued [Order dated 14.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnPPA14Oct26.pdf">Extension of deputation period to Thiru.S. Dhinesh,
-                U.D.C, Department of Forest &amp; Wild Life, Puducherry - Ex-post facto approval – Accorded
-                [Order dated 14.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_13.10.26.pdf">PCS - Transfer and posting of Thiru I. Raghavan,
-                Commissioner, Yanam Municipality [Order dated 13.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.88_2026.pdf">IPS - Transfer and posting of IPS officers [G.O. dated
-                12.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Circular_12.10.26.pdf">Training Programme on “KARMAYOGA – A Framework for
-                Stress-free Working” on 14.10.2026 at JIPMER Auditorium, Puducherry – Participation of Heads of
-                Departments and Heads of Offices – Requested – Reg [Circular dated 12.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrStenoGr.II12Oct26.pdf">Transfer and posting of Stenographers Gr.II -
-                Orders - Issued [Memo. dated 12.10.2026]</a>
-            <p></p><br>
-            <a href="/CC/Transfer/TfrDriver12Oct26.pdf">Transfer and posting of Drivers (LMV) - Orders - Issued
-                [Memo. dated 12.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Promotion/UDCapptOrder9Oct26.pdf">Offer of Appointment to the post of UDC - Orders -
-                Issued [Memorandum dated 09.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDutyModification9Oct26.pdf">Sparing of services of officials/staff
-                for Liaison duty - Modification Orders - Issued [I.D. Note dated 09.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty9Oct26.pdf">Sparing of services of officials/staff for Liaison
-                duty - Orders - Issued [I.D. Note dated 09.10.2026]</a>
-            <p></p><br>
-            <a href="/EXAM/Circulars/ID.Note_07.10.26.pdf">Conduct of 'Accounts Test (Higher)' - Applications
-                called for - <b>Last date for receiving applications: 31.10.2026</b> [ID Note / Memo dated
-                07.10.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/LiaisonDuty6Oct26.pdf">Sparing of services of official/staff for Protocol
-                duty - Orders - Issued [I.D. Note dated 06.10.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Circular_06.10.26.pdf">Grant of ‘Off’ on post-poll day to Government
-                servants engaged in poll duty – Reg [Circular dated 06.10.2026]</a>
-            <p></p><br>
-
-            <a href="/Exam/Circulars/Notification_30.09.26.pdf">Notification for conduct LDCE for promotion to
-                the post of 'Assistant' <b>on 24.10.2026</b> [Notification dated 30.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Gandhi_Jayanthi_2026.pdf">Celebration of birth anniversary of Mahatma Gandhi
-                as <b>Gandhi Jayanthi</b> on 02.10.2026 – Reg [Circular dated 28.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/Swachhata_2026.pdf">Swachhata Hi Seva-2026 (Cleanliness is Service) –
-                Conduct of special cleanliness drive in Government offices – Reg [Circular dated 28.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/CirPuducherryHouse18Sep26.pdf">Filling up of the posts of Superintendent and
-                Assistant in the O/o. the Resident Commissioner, Puducherry House, New Delhi - Calling for
-                willingness [Circular Note dated 18.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/SpareService18Sep26.pdf">Sparing the services of the officials and staff for
-                Protocol duty - Orders - Issued [Memo dated 18.09.2026]</a>
-            <p></p><br>
-            <a href="/SeniorityList/FinSenStenoII17Sep26.pdf">Final Seniority List of Stenographer Gr.II -
-                Issued [G.O dated 17.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/SerPartAsstReg17Sep26.pdf">Regularisation of ad-hoc appointments in the post
-                of Assistant - Service particulars &amp; caste certificate called for - Reg [I.D. Note dated
-                17.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.81_2026.pdf">IAS - Relief of Ms.Ishita Rathi, IAS, District Collector, Karaikal
-                [G.O. dated 16.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_16.09.26.pdf">IAS - Temporary link arrangement to look after the
-                charges of District Collector, Karaikal [Order dated 16.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnSDAP16Sep26.pdf">Extension of deputation period to Thiru. R.
-                Thandavamoorthi, Assistant, working in the same capacity in the Sports Development Authority of
-                Puducherry, Puducherry - Orders - Issued [Order dated 16.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Deputation/DepuExtnNCP15Sep2026.pdf">Extension of deputation period to Thiru. C.
-                Ramesh, Superintendent working as Commissioner Gr.I in Nettapakkam Commune Panchayat, Puducherry
-                - Orders - Issued [Order dated 11.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.80_2026.pdf">PCS - Retirement of Thiru M. Ranganadin, Director of Stationery
-                &amp; Printing, Puducherry on superannuation [G.O. dated 09.09.2026]</a>
-            <p></p><br>
-            <a href="/GC/Promotion/Memo_07.09.26.pdf">MTS - Absorption of MTS (General) - Modification orders
-                [Memorandum dated 07.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Circulars/SerPlace7Sep26.pdf">Sparing the services of the officials and staff for
-                Protocol duty - Orders - Issued [Memo dated 07.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.79_2026.pdf">IAS - Posting of Ms. Rupal Rana, IAS as Sub-Collector (North),
-                Puducherry [G.O. dated 04.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_04.09.26.pdf">PCS - Posting of Shri Dayanand Tendolkar as Director of
-                Higher &amp; Technical Education, Puducherry [Order dated 04.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/IAS_Link_03.09.26.pdf">IAS - Link arrangement among Secretaries to Government
-                [Order dated 03.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.78_2026.pdf">IAS - Allocation of additional subjects to Shri A.S.P.S. Ravi
-                Prakash, I.A.S., CEO, Puducherry [G.O. dated 02.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/GOs/GO.77_2026.pdf">IAS - Relief of Shri R. Kesavan, IAS, Secretary to Govt.
-                (Personnel), Puducherry [G.O. dated 02.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/TfrAsst2Sep26.pdf">Transfer and posting of Assistants - Orders - Isssued
-                [Memo. dated 02.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Promotion/AsstApptOrder2Sep26.pdf">Offer of Appointment to the post of Assistant -
-                Orders - Issued [Memorandum dated 02.09.2026]</a>
-            <p></p><br>
-            <a href="/CCD/GOs/GO.76_2026.pdf">Guidelines for selection of Meritorious Sports Person (MSP)
-                candidates in direct recruitment to Group-C posts [G.O. dated 01.09.2026]</a>
-            <p></p><br>
-            <a href="/GC/Transfer/Memo1_01.09.26.pdf">MTS - Transfer and posting of MTS (General) - Modification
-                orders [Memorandum dated 01.09.2026]</a>
-            <p></p><br>
-            <a href="/GC/Promotion/Memo_01.09.26.pdf">MTS - Absorption of MTS (General) - Modification orders
-                [Memorandum dated 01.09.2026]</a>
-            <p></p><br>
-            <a href="/SS2/Transfer/RelTfrUDC1Sep26.pdf">Transfer and posting of UDCs - Instructions / Relieving
-                Orders - Isssued [Memo. dated 01.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Transfer/Order_01.09.26.pdf">PCS - Temporary additional charge arrangement for the
-                post of Under Secretary (Health) [Order dated 01.09.2026]</a>
-            <p></p><br>
-            <a href="/SS1/Circulars/ID.Note_01.09.26.pdf">AIS - iGOT Karmayogi – Mandatory completion of
-                prescribed courses and Comprehensive Assessment by AIS Officers for APAR Cycle 2026-27 – Reg [ID
-                Note dated 01.09.2026]</a>
-            <p></p><br>
-            <a href="/CC/Circulars/SpareSerDriver1Sep26.pdf">Sparing the services of Driver Grade-III for
-                Protocol Duty - Orders - Issued [I.D. Note dated 01.09.2026]</a>
-            <p></p><br>
-
-
-            <!-- SCROLLER CONTENT ENDS HERE -->
-
-        </font>
+<body>
+    <noscript>
+        You need to enable JavaScript to run this app.
+    </noscript>
+    <div id="root">
+        <div class="sitwraper">
+            <div class="">
+                <div class="topheader">
+                    <div class="thright rhmenu">
+                        <ul>
+                            <li>
+                                <div class="form-check form-switch">
+                                    <label class="" for=""
+                                        style="margin: 0px 3rem 0px 0px; color: white; font-size: 13px;">
+                                        Screen Reader Access
+                                    </label>
+                                    <input class="form-check-input" id="flexSwitchCheckDefault" role="switch"
+                                        type="checkbox" value="false" />
+                                </div>
+                            </li>
+                            <li class="lang_select">
+                                <button aria-expanded="false" aria-haspopup="true" class="dropdown-toggle"
+                                    data-toggle="dropdown" id="langView" type="button">
+                                    English
+                                </button>
+                                <div class="top-left-auto dropdown-menu false">
+                                    <a class="dropdown-item" data-value="English" href="# ">
+                                        English
+                                    </a>
+                                    <a class="dropdown-item" data-value="Marathi" href="# ">
+                                        Marathi
+                                    </a>
+                                </div>
+                            </li>
+                            <li class="font_view">
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main_header">
+            <div class="container">
+                <div class="header_wrap">
+                    <figure class="lion_img">
+                        <img alt="Head" src="/static/media/lion.a02db924.svg" />
+                    </figure>
+                    <figure class="mpsc_txt">
+                        <img alt="MPSC" src="/static/media/header.7a450d72.png" />
+                    </figure>
+                    <figure class="logo">
+                        <img alt="Logo" src="/static/media/logo.7a984172.png" />
+                    </figure>
+                </div>
+            </div>
+        </div>
+        <nav class="p-0 nav-fix-bgc navbar navbar-expand-lg navbar-expand-md navbar-expand-md">
+            <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                class="b-shadow-none navbar-toggler" data-bs-target="#navbarSupportedContent" data-bs-toggle="collapse"
+                type="button">
+                <span class="nav-btn-bgimg navbar-toggler-icon">
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="">
+                <div class="fullmenuwrapper" id="navigation">
+                    <div class="d-block container mw-full">
+                        <div class="menuwraper">
+                            <ul class="mainmenu mainmenubox navigation-menu">
+                                <li class="homeicon">
+                                    <a href="/home">
+                                        <img alt="homeIcon" src="/static/media/home.8b1060fd.svg" />
+                                    </a>
+                                </li>
+                                <li class="has-submenu">
+                                    <a href="true">
+                                        <span>
+                                            ABOUT MPSC
+                                        </span>
+                                    </a>
+                                    <ul class="submenuwrap">
+                                        <li class="">
+                                            <a href="/constitutional_provision/26">
+                                                <span>
+                                                    Constitutional Provisions
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/chairman_message/100">
+                                                <span>
+                                                    Hon. Chairman's Message
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/office_disclosures_/111">
+                                                <span>
+                                                    Office Disclosures
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/the_commission/27">
+                                                <span>
+                                                    The Commission
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/former_office_bearers/28">
+                                                <span>
+                                                    Former Office Bearers
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/annual_reports/29">
+                                                <span>
+                                                    Annual Reports
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/minutes_of_meeting/30">
+                                                <span>
+                                                    Minutes of Meeting
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/rules_of_procedure/31">
+                                                <span>
+                                                    Rules of Procedure
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/acts_regulations/32">
+                                                <span>
+                                                    Acts / Regulations
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/e_news_letter/98">
+                                                <span>
+                                                    E-News Letter
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="has-submenu">
+                                    <a href="true">
+                                        <span>
+                                            Candidate Information
+                                        </span>
+                                    </a>
+                                    <ul class="submenuwrap">
+                                        <li class="">
+                                            <a href="/adv_notification/8">
+                                                <span>
+                                                    Advertisements / Notifications / Corrigendums
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="has-submenu dropdown">
+                                            <a href="true">
+                                                <span>
+                                                    Results
+                                                </span>
+                                            </a>
+                                            <ul class="submenuwrap">
+                                                <li class="">
+                                                    <a href="/provisional_selection_list/105">
+                                                        <span>
+                                                            Provisional Selection List
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/result_of_exam/11">
+                                                        <span>
+                                                            Results of Examinations/Recruitment
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/results_merit_list/14">
+                                                        <span>
+                                                            Merit List
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/results_final_recomm_list/15">
+                                                        <span>
+                                                            Final Recommendation List
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/results_recomm_waiting_list/16">
+                                                        <span>
+                                                            Recommendation from waiting List
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/candidates_scoring_below_qualifying_marks/125">
+                                                        <span>
+                                                            Candidates scoring below qualifying marks
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li class="">
+                                            <a href="/prev_que_papers/9">
+                                                <span>
+                                                    Previous Question Papers
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/specimen_answer_booklet/112">
+                                                <span>
+                                                    Specimen Answer Booklet
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/debarred_blacklisted_candidates/47">
+                                                <span>
+                                                    Debarred / Blacklisted Candidate
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/results_not_qualified/13">
+                                                <span>
+                                                    List of Not Eligible Candidates after scrutiny
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="has-submenu dropdown">
+                                            <a href="true">
+                                                <span>
+                                                    Instructions
+                                                </span>
+                                            </a>
+                                            <ul class="submenuwrap">
+                                                <li class="">
+                                                    <a href="/general_instruction/34">
+                                                        <span>
+                                                            General Instruction
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/persons_with_benchmark_disabilities/35">
+                                                        <span>
+                                                            Persons with Benchmark Disabilities(PwBD)
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/general_instruction/83">
+                                                        <span>
+                                                            Guidelines for Examination
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li class="">
+                                            <a href="/list_of_eligible_candidates_for_interview-direct_recruitment/109">
+                                                <span>
+                                                    List of Eligible Candidates after scrutiny
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="has-submenu dropdown">
+                                            <a href="true">
+                                                <span>
+                                                    Schedule
+                                                </span>
+                                            </a>
+                                            <ul class="submenuwrap">
+                                                <li class="">
+                                                    <a href="/schedule_physical_test/22">
+                                                        <span>
+                                                            Schedule for Physical Tests
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/tentative_schedule_for_competitive_exam/19">
+                                                        <span>
+                                                            Tentative Schedule of Competitive Examinations
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/current_status_of_competitive_exam/20">
+                                                        <span>
+                                                            Current Status of Competitive Examinations
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/schedule_interviews/21">
+                                                        <span>
+                                                            Schedule for Interviews
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li class="">
+                                            <a href="/announcement_and_circular/4">
+                                                <span>
+                                                    Announcement and Circular
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="has-submenu dropdown">
+                                            <a href="true">
+                                                <span>
+                                                    Examination
+                                                </span>
+                                            </a>
+                                            <ul class="submenuwrap">
+                                                <li class="">
+                                                    <a href="/examination_scheme/17">
+                                                        <span>
+                                                            Scheme of Examination
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="/examination_syllabus/18">
+                                                        <span>
+                                                            Syllabus of Examination
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li class="">
+                                            <a href="/duties_responsibilities/10">
+                                                <span>
+                                                    Duties and Responsibilities of various Posts
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/answer_keys_of_examinations/45">
+                                                <span>
+                                                    Answer Keys of Examinations
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="has-submenu">
+                                    <a href="true">
+                                        <span>
+                                            Online facilities
+                                        </span>
+                                    </a>
+                                    <ul class="submenuwrap">
+                                        <li class="">
+                                            <a href="https://mpsconline.gov.in/candidate" rel="noopener noreferrer"
+                                                target="_blank">
+                                                <span>
+                                                    Online Application System
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="has-submenu dropdown">
+                                            <a href="true">
+                                                <span>
+                                                    Computer Based Examinations
+                                                </span>
+                                            </a>
+                                            <ul class="submenuwrap">
+                                                <li class="">
+                                                    <a href="https://cdn3.digialm.com//OnlineAssessment/index.html?31485@@M215"
+                                                        rel="noopener noreferrer" target="_blank">
+                                                        <span>
+                                                            Mock Test
+                                                        </span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li class="">
+                                            <a href="https://paymentsmpsc.org/mpsconline/public/MarksSheetLogin"
+                                                rel="noopener noreferrer" target="_blank">
+                                                <span>
+                                                    Retotalling of Marks
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="https://paymentsmpsc.org/mpsconline/public/objectionAnswerKey"
+                                                rel="noopener noreferrer" target="_blank">
+                                                <span>
+                                                    Question Paper Objection
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="http://65.2.95.159/mpsconline/public/candidateLogin"
+                                                rel="noopener noreferrer" target="_blank">
+                                                <span>
+                                                    Certificate Upload
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="http://65.2.95.159/mpsconline/public/postPrefLogin"
+                                                rel="noopener noreferrer" target="_blank">
+                                                <span>
+                                                    Preference
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="has-submenu">
+                                    <a href="true">
+                                        <span>
+                                            FAQ
+                                        </span>
+                                    </a>
+                                    <ul class="submenuwrap">
+                                        <li class="">
+                                            <a href="/faqs/103">
+                                                <span>
+                                                    FAQs
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="">
+                                    <a href="https://advisor.mpsc.gov.in/AdvisorPortal/public/login"
+                                        rel="noopener noreferrer" target="_blank">
+                                        <span>
+                                            Advisor Portal
+                                        </span>
+                                    </a>
+                                </li>
+                                <li class="has-submenu">
+                                    <a href="true">
+                                        <span>
+                                            Divyang Corner
+                                        </span>
+                                    </a>
+                                    <ul class="submenuwrap">
+                                        <li class="">
+                                            <a href="/instructions_for_divyang_candidates/122">
+                                                <span>
+                                                    Instructions for Divyang candidates
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/instructions_for_divyang_candidates/123">
+                                                <span>
+                                                    List of candidates eligible for Scribe/Compensatory time
+                                                </span>
+                                            </a>
+                                        </li>
+                                        <li class="">
+                                            <a href="/announcement_for_scribe_and/or_compensatory_time/124">
+                                                <span>
+                                                    Announcement for Scribe and/or Compensatory time
+                                                </span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="check">
+                                    <a href="/gallery">
+                                        GALLERY
+                                    </a>
+                                </li>
+                                <li class="d-none last-elements">
+                                    <div class="search_wrap">
+                                        <input placeholder="Type here" type="text" />
+                                        <button class="btn btn-link">
+                                            Search
+                                        </button>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="contruction_title_wrap">
+        </div>
+        <div>
+            <div class="col-10 offset-1">
+                <div class="main_content">
+                    <div class="container">
+                        <div class="main_content">
+                            <div class="toptitle">
+                                <div class="breacrubox">
+                                </div>
+                            </div>
+                            <div class="min-hgt-450 text-center">
+                                <span>
+                                    No data found
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer footer-absolute">
+                <div class="middlemnuerap">
+                    <div class="container">
+                        <ul>
+                            <li>
+                                <a class="text-uppercase" href="/imp_gov_orders/2">
+                                    <span>
+                                        IMPORTANT GOVT.ORDERS
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/downloads/71">
+                                    <span>
+                                        DOWNLOADS
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/tenders/23">
+                                    <span>
+                                        Tenders
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/purchase_requisitions/24">
+                                    <span>
+                                        Purchase Requisitions
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/citizens_charter/64">
+                                    <span>
+                                        CITIZENS CHARTER
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/relatedlinks/68">
+                                    <span>
+                                        RELATED LINKS
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/contact_us/69">
+                                    <span>
+                                        CONTACT US
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/contact_us/80">
+                                    <span>
+                                        Privacy Policy
+                                    </span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="text-uppercase" href="/rti/104">
+                                    <span>
+                                        RTI
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="upwrapperfull">
+                    <div class="container">
+                        <div class="updatewrap">
+                            <div class="updatebox upleftbox">
+                                <p>
+                                    <span>
+                                        Last updated on : 31-12-2026
+                                    </span>
+                                </p>
+                            </div>
+                            <div class="updatebox uprightbox">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer_bottom">
+                    <div class="container">
+                        <div class="bottom_wrap">
+                            <ul class="bleftbox">
+                                <li>
+                                    <a href="# ">
+                                        <span>
+                                            Disclaimer
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                            <p class="bmiddlebox">
+                                <span>
+                                    This is the official website of Maharashtra Public Service Commission. All Rights
+                                    Reserved.
+                                </span>
+                            </p>
+                            <ul class="brightbox">
+                                <li>
+                                    <a href="# ">
+                                        <img alt="w2Logo"
+                                            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJ0AAAAcCAIAAAD0qCr8AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RjMwRjVCRDAzQUZBMTFFQkFENDNEQzM0MUJFM0ZFNUMiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RjMwRjVCRDEzQUZBMTFFQkFENDNEQzM0MUJFM0ZFNUMiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpGMzBGNUJDRTNBRkExMUVCQUQ0M0RDMzQxQkUzRkU1QyIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpGMzBGNUJDRjNBRkExMUVCQUQ0M0RDMzQxQkUzRkU1QyIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PsKMLXAAACAcSURBVHja7HtpkF5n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" />
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="appLoader">
+            <div class="preloader">
+                <div class="loader_wrap">
+                    <figure>
+                        <img alt="Lion" src="/static/media/logo.7a984172.png" />
+                    </figure>
+                    <div class="spinner">
+                        <div>
+                        </div>
+                        <div>
+                        </div>
+                        <div>
+                        </div>
+                        <div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div aria-live="assertive" class="redux-toastr">
+            <div>
+                <div class="top-left">
+                </div>
+                <div class="top-right">
+                </div>
+                <div class="top-center">
+                </div>
+                <div class="bottom-left">
+                </div>
+                <div class="bottom-right">
+                </div>
+                <div class="bottom-center">
+                </div>
+            </div>
+        </div>
     </div>
-
+    <script>
+        !function (e) { function t(t) { for (var n, o, i = t[0], c = t[1], l = t[2], f = 0, p = []; f < i.length; f++)o = i[f], Object.prototype.hasOwnProperty.call(a, o) && a[o] && p.push(a[o][0]), a[o] = 0; for (n in c) Object.prototype.hasOwnProperty.call(c, n) && (e[n] = c[n]); for (s && s(t); p.length;)p.shift()(); return u.push.apply(u, l || []), r() } function r() { for (var e, t = 0; t < u.length; t++) { for (var r = u[t], n = !0, o = 1; o < r.length; o++) { var c = r[o]; 0 !== a[c] && (n = !1) } n && (u.splice(t--, 1), e = i(i.s = r[0])) } return e } var n = {}, o = { 1: 0 }, a = { 1: 0 }, u = []; function i(t) { if (n[t]) return n[t].exports; var r = n[t] = { i: t, l: !1, exports: {} }; return e[t].call(r.exports, r, r.exports, i), r.l = !0, r.exports } i.e = function (e) { var t = []; o[e] ? t.push(o[e]) : 0 !== o[e] && { 4: 1, 5: 1, 6: 1 }[e] && t.push(o[e] = new Promise((function (t, r) { for (var n = "static/css/" + ({}[e] || e) + "." + { 3: "31d6cfe0", 4: "a48a0f68", 5: "a683da8f", 6: "a683da8f", 7: "31d6cfe0", 8: "31d6cfe0" }[e] + ".chunk.css", a = i.p + n, u = document.getElementsByTagName("link"), c = 0; c < u.length; c++) { var l = (s = u[c]).getAttribute("data-href") || s.getAttribute("href"); if ("stylesheet" === s.rel && (l === n || l === a)) return t() } var f = document.getElementsByTagName("style"); for (c = 0; c < f.length; c++) { var s; if ((l = (s = f[c]).getAttribute("data-href")) === n || l === a) return t() } var p = document.createElement("link"); p.rel = "stylesheet", p.type = "text/css", p.onload = t, p.onerror = function (t) { var n = t && t.target && t.target.src || a, u = new Error("Loading CSS chunk " + e + " failed.\n(" + n + ")"); u.code = "CSS_CHUNK_LOAD_FAILED", u.request = n, delete o[e], p.parentNode.removeChild(p), r(u) }, p.href = a, document.getElementsByTagName("head")[0].appendChild(p) })).then((function () { o[e] = 0 }))); var r = a[e]; if (0 !== r) if (r) t.push(r[2]); else { var n = new Promise((function (t, n) { r = a[e] = [t, n] })); t.push(r[2] = n); var u, c = document.createElement("script"); c.charset = "utf-8", c.timeout = 120, i.nc && c.setAttribute("nonce", i.nc), c.src = function (e) { return i.p + "static/js/" + ({}[e] || e) + "." + { 3: "3918f973", 4: "9b85fb8a", 5: "de0c5340", 6: "cba934b7", 7: "a5bb5644", 8: "341a3327" }[e] + ".chunk.js" }(e); var l = new Error; u = function (t) { c.onerror = c.onload = null, clearTimeout(f); var r = a[e]; if (0 !== r) { if (r) { var n = t && ("load" === t.type ? "missing" : t.type), o = t && t.target && t.target.src; l.message = "Loading chunk " + e + " failed.\n(" + n + ": " + o + ")", l.name = "ChunkLoadError", l.type = n, l.request = o, r[1](l) } a[e] = void 0 } }; var f = setTimeout((function () { u({ type: "timeout", target: c }) }), 12e4); c.onerror = c.onload = u, document.head.appendChild(c) } return Promise.all(t) }, i.m = e, i.c = n, i.d = function (e, t, r) { i.o(e, t) || Object.defineProperty(e, t, { enumerable: !0, get: r }) }, i.r = function (e) { "undefined" != typeof Symbol && Symbol.toStringTag && Object.defineProperty(e, Symbol.toStringTag, { value: "Module" }), Object.defineProperty(e, "__esModule", { value: !0 }) }, i.t = function (e, t) { if (1 & t && (e = i(e)), 8 & t) return e; if (4 & t && "object" == typeof e && e && e.__esModule) return e; var r = Object.create(null); if (i.r(r), Object.defineProperty(r, "default", { enumerable: !0, value: e }), 2 & t && "string" != typeof e) for (var n in e) i.d(r, n, function (t) { return e[t] }.bind(null, n)); return r }, i.n = function (e) { var t = e && e.__esModule ? function () { return e.default } : function () { return e }; return i.d(t, "a", t), t }, i.o = function (e, t) { return Object.prototype.hasOwnProperty.call(e, t) }, i.p = "/", i.oe = function (e) { throw console.error(e), e }; var c = this.webpackJsonpmpsc_web_ui = this.webpackJsonpmpsc_web_ui || [], l = c.push.bind(c); c.push = t, c = c.slice(); for (var f = 0; f < c.length; f++)t(c[f]); var s = l; r() }([])
+    </script>
+    <script src="/static/js/2.45d1a81c.chunk.js">
+    </script>
+    <script src="/static/js/main.137462b8.chunk.js">
+    </script>
 </body>
 
 </html>

@@ -129,23 +129,19 @@ NORTHEAST_INDIA = {
 }
 
 WEST_INDIA = {
-    "Goa": {
+    "Goa": [
        "https://www.goa.gov.in/citizen/recruitment/",
-       "https://infotech.goa.gov.in/announcements",
        "https://www.gbshse.in/#/announcements"
-    },
-    "Gujarat": {
+    ],
+    "Gujarat": [
         "https://gad.gujarat.gov.in/personnel/notifications.htm",
-        "https://gpsc.gujarat.gov.in/dashboard?stage=Advertisement"
-    },
-    "Maharashtra": {
-        "https://mpsc.gov.in/announcement_and_circular/4",
-        "https://mpsc.gov.in/adv_notification/8",
-    },
-    "Rajasthan": {
-        "https://rpsc.rajasthan.gov.in/news",
+    ],
+    "Maharashtra": [
+       "https://lokbhavan.maharashtra.gov.in/en/category/press-release"
+    ],
+    "Rajasthan": [
         "https://dipr.rajasthan.gov.in/press-release-list/85"
-    },
+    ]
 }
 
 CENTRAL_INDIA = {

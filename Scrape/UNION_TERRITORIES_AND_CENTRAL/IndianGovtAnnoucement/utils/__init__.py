@@ -25,11 +25,9 @@ async def scrape_website(url:str,base_url:str="https://www.pib.gov.in/Allrel.asp
 
         soup = BeautifulSoup(html, 'html.parser')
 
-
         announcements = []
         
         office_sections = soup.find_all("li")
-
 
         for section in office_sections:
             office_name_tag = section.find("h3", class_="font104")
@@ -67,7 +65,7 @@ async def scrape_website(url:str,base_url:str="https://www.pib.gov.in/Allrel.asp
                     "content": content,
                     "state": "IndianGovt"
                 })
-        
+
         return announcements
     
     except Exception as e:

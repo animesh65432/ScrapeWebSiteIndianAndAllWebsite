@@ -13,26 +13,33 @@ async def scrape_website(url: str):
     try:
         driver = await create_driver()
 
-        if not await load_with_retry(driver, url, html_element=".data-table-1.doc-table.bt", retries=3, delay=3):
+        if not await load_with_retry(driver, url, html_element="table", retries=3, delay=3):
             print("❌ Page failed to load after 3 retries")
             await safe_quit(driver=driver)
             return []
+
+        print("loading url",url)
         
 
         loop = asyncio.get_event_loop()
         html = await loop.run_in_executor(None, lambda: driver.page_source)
 
+        print("html",html)
+
         await safe_quit(driver=driver)
         driver = None
 
         soup = BeautifulSoup(html, 'html.parser')
-        table = soup.find("table", {"class": "data-table-1 doc-table bt"})
+
+        table = soup.find("table")
         
         if not table:
             print("Table not found")
             return []
         
         annoucments_html_lists = table.find("tbody").find_all("tr")
+
+        print("annoucment_html_lists",annoucments_html_lists)
         
        
         today = datetime.now().strftime("%d/%m/%Y")
@@ -56,10 +63,10 @@ async def scrape_website(url: str):
                     announcement_date = date_span.text.strip() if date_span else ""
                     
                     if announcement_date == today:
-                        # Extract PDF link (third column)
                         file_cell = cells[2]
                         pdf_link_tag = file_cell.find("a", href=True)
                         pdf_link = pdf_link_tag.get('href', '') if pdf_link_tag else ""
+                        
                         
                         announcement_data = {
                             'title': title,
@@ -73,6 +80,8 @@ async def scrape_website(url: str):
             except Exception as row_error:
                 print(f"Error parsing row: {row_error}\n")
                 continue
+
+        print(f"Total announcements found: {len(announcements)}")
         
         return announcements
         
